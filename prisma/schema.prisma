@@ -1,0 +1,20 @@
+generator client {
+  provider = "prisma-client"
+  output = "../src/generated/prisma"
+}
+datasource db {
+  provider = "postgresql"
+}
+model SiteContent {
+  id String @id
+  data Json
+  updatedAt DateTime @updatedAt
+}
+model Lead {
+  id String @id
+  payload Json
+  status String @default("new")
+  photo String?
+  notification String @default("not_configured")
+  createdAt DateTime @default(now())
+}

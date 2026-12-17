@@ -1,0 +1,14 @@
+node_modules/
+.next/
+.env*
+!.env.example
+.data/
+src/generated/
+*.tsbuildinfo
+output/
+.vercel/
+.playwright-mcp/
+*.tgz
+# Original duplicate downloads are kept locally; the site uses optimized WebP.
+public/images/*.jpg
+public/images/*.png
